@@ -373,6 +373,86 @@ button.navbar-toggler.navbar-toggler-right {
   border-color: #384f38;
 }
 
+/* Triglavian faction colors - red/orange theme */
+.btn-triglavian,
+.btn-triglavian:focus,
+.btn-triglavian:active,
+.btn-triglavian.active {
+  color: #ff9966;
+  background-color: #4d1a1a;
+  border-color: #cc3333;
+}
+.btn-triglavian:hover,
+.open .dropdown-toggle.btn-triglavian {
+  color: #ffaa77;
+  background-color: #662222;
+  border-color: #dd4444;
+}
+
+/* EDENCOM faction colors - blue/white theme */
+.btn-edencom,
+.btn-edencom:focus,
+.btn-edencom:active,
+.btn-edencom.active {
+  color: #aaccff;
+  background-color: #1a2e4d;
+  border-color: #4477cc;
+}
+.btn-edencom:hover,
+.open .dropdown-toggle.btn-edencom {
+  color: #bbddff;
+  background-color: #223866;
+  border-color: #5588dd;
+}
+
+/* Mordu's Legion colors - grey/blue theme */
+.btn-mordus,
+.btn-mordus:focus,
+.btn-mordus:active,
+.btn-mordus.active {
+  color: #99bbdd;
+  background-color: #2a3340;
+  border-color: #556677;
+}
+.btn-mordus:hover,
+.open .dropdown-toggle.btn-mordus {
+  color: #aaccee;
+  background-color: #334455;
+  border-color: #667788;
+}
+
+/* Society of Conscious Thought - purple theme */
+.btn-soct,
+.btn-soct:focus,
+.btn-soct:active,
+.btn-soct.active {
+  color: #cc99ff;
+  background-color: #332244;
+  border-color: #663399;
+}
+.btn-soct:hover,
+.open .dropdown-toggle.btn-soct {
+  color: #ddaaff;
+  background-color: #443355;
+  border-color: #7744aa;
+}
+
+/* CONCORD colors - gold/white theme */
+.btn-concord,
+.btn-concord:focus,
+.btn-concord:active,
+.btn-concord.active {
+  color: #ffdd99;
+  background-color: #443322;
+  border-color: #aa8844;
+}
+.btn-concord:hover,
+.open .dropdown-toggle.btn-concord {
+  color: #ffeeaa;
+  background-color: #554433;
+  border-color: #bb9955;
+}
+
 .ship {
   text-align: center;
 }
@@ -542,6 +622,26 @@ button.navbar-toggler.navbar-toggler-right {
 
 .card-header-pirate {
   background-color: #324a32;
+}
+
+.card-header-triglavian {
+  background-color: #662222;
+}
+
+.card-header-edencom {
+  background-color: #223866;
+}
+
+.card-header-mordus {
+  background-color: #334455;
+}
+
+.card-header-soct {
+  background-color: #443355;
+}
+
+.card-header-concord {
+  background-color: #554433;
 }
 
 .amarr {
